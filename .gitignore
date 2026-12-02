@@ -1,0 +1,27 @@
+# Maven build artifacts
+target/
+
+# Java compiled files
+*.class
+*.log
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+.classpath
+.project
+.settings/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system
+.DS_Store
+Thumbs.db
